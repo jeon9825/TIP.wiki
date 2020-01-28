@@ -1,4 +1,4 @@
-```java
+`
 BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));`
 
 1. System.in
