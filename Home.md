@@ -1,6 +1,7 @@
 Welcome to the TIP wiki! 👍 
 
 [배열과 관련된 모든 것: Arrays Class](https://github.com/jeon9825/TIP/wiki/Java-Arrays-Class)
+
 [선입선출? 후입선출?: Deque](https://github.com/jeon9825/TIP/wiki/Java-Deque)
 
 -------------------------------------------------------------------------
