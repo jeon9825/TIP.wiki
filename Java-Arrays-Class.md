@@ -64,3 +64,5 @@ Java 언어의 배열은 어떤 클래스의 객체이고,
 
 - static String deepToString(Object[] a)   
    다차원 배열의 내용을 문자열로 변환해서 리턴한다.
+
+**binarySearch(이진탐색)은 정렬된 배열에 대해서 탐색해야 한다. 정렬되지 않는 배열에 대해서 binary search 메소드를 호출하면 이상한 값이 리턴된다.**
