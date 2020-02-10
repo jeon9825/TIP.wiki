@@ -35,4 +35,32 @@ Java 언어의 배열은 어떤 클래스의 객체이고,
 - static boolean equals(T[] a1, T[] a2)   
    배열 a1의 원소에 대해서 equals 메소드를 호출하여 배열 a2에서 같은 위치(index)의 원소 equality를 비교한다.
 
-- 
+- static boolean deepEquals(T[] a1, T[] a2)    
+   Arrays.equals(T[] a1, T[] a2) 메소드와 거의 같은 일을 한다.  
+   1차원 배열인 경우에는 equals 메소드를 사용하고,   
+   다차원 배열인 경우에는 deepEquals 메소드를 사용해야 한다.   
+
+- static void fill(T[] a, T value)   
+   배열의 모든 원소에 value 값을 대입한다. 
+
+- static void fill(T[] a, int from, int to, T value)   
+   배열의 from index 에서 to index 까지 원소에 value 값을 대입한다.
+
+- static int hashCode(T[] a)   
+   배열에 들어있는 객체들의 hashCode 값을 전부 고려하여 전체 hashCode 값을 계산하여 리턴한다.
+   Object 클래스에 int hashCode(); 메소드가 있다. 이 메소드는 this 객체의 hashCode 값을 계산하여 리턴한다. hash table에 객체를 저장할 때 이 hashCode 값이 사용된다.
+
+- static int deepHashCode(T[] a)   
+   Arrays.hashCode(T[] a) 메소드와 거의 같은 일을 한다. 1차원 배열인 경우에는 hashCode 메소드를 사용하고, 다차원 배열인 경우에는 deepHashCode 메소드를 사용해야한다.
+
+- static void sort(T[] a)   
+배열의 원소를 정렬한다. 배열의 원소의 타입 T는 기본 자료형이거나, Comparable interface 를 implements한 클래스 타입이어야 한다. 예를 들어 Java의 String 클래스나 Date 클래스는 Comparable interface 를 implements 하였다. 값의 크기를 비교할 수 있는, Java 표준 라이브러리의 클래스들은 대부분 Comparable interface 를 implements 하였다.
+
+- static void sort(T[] a, Comparator<T> comparator)   
+   배열의 원소를 정렬한다. 정렬하기 위해서 배열의 원소를 비교할 때, comparator의 compare 메소드를 사용한다.
+
+- static String toString(T[] a)   
+   배열의 내용을 문자열로 변환해서 리턴한다.
+
+- static String deepToString(Object[] a)   
+   다차원 배열의 내용을 문자열로 변환해서 리턴한다.
