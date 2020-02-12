@@ -40,3 +40,16 @@ Inserts the specified element at the specified position in this list.
    in the order that they are returned by the specified collection's iterator.   
 
 ### 4) accessing elements
+- boolean isEmpty()
+   Returns true if this list contains no elements.
+
+- E get(int index)   
+   Returns the element at the specified position in this list.
+
+- E set(int index, E element)   
+   Replaces the element at the specified position in this list with the specified element.   
+   Returns the element previously at the specified position.   
+
+- int size()
+   Return the number of elements in this list.   
+
