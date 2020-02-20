@@ -39,7 +39,7 @@ ten1 ~ ten5 까지를 두 그룹으로 나눠보면 {ten1, ten4, ten5}와 {ten2,
 
 요약하면, valueOf() 메서드는 캐쉬된 객체를 공유하는 방식으로 객체를 생성(참조)하는 특징이 있습니다.   
 
-### 2. Immutable
+#### 2. Immutable
 BigInteger 객체는 모두 String 객체처럼 immutable 객체입니다. 따라서 한번 생성된 객체의 상태를 변경할 수 없습니다. 예를 들면, 다음 코드는n   
 ```java
 public static void immutabilityTest() {
