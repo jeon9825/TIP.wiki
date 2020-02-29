@@ -53,3 +53,23 @@ Inserts the specified element at the specified position in this list.
 - int size()
    Return the number of elements in this list.   
 
+### 5) removing elements
+- void clear()
+   Remove all of the elements from this list.   
+- E remove(int index)
+   Removes the element at the specified position in this list.   
+   Returns the element that was removed from the list.   
+- boolean remove(Object o)
+   Removes the first occurence of the specified element from the list, if it is present.   
+
+- boolean removeAll(Collection<?> c)
+   Removes from this list all of its elements that are contained in the specified collection.   
+
+- boolean removeIf(Predicate<? super E> filter)
+   Removes all of the elements of this collection thar satisfy the given predicate.   
+
+- boolean void removeRange(int fromIndex, int toIndex) 
+   Removes from this list all of the elements whose index is between fromIndex, inclusive ,and toIndex, exclusive.   
+
+- boolean retainAll(Collection<?> c)
+    Retains only the elements in this lsit that are contained in the specified collection.   
